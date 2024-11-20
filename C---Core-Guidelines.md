@@ -1,0 +1,1 @@
+This page is to discuss about the C++ core guidelines to be used.
