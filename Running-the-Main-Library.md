@@ -7,6 +7,7 @@ Needed:
 - C++ Compiler: A C++17-compatible compiler - https://linuxconfig.org/how-to-install-g-the-c-compiler-on-ubuntu-20-04-lts-focal-fossa-linux; https://www.naukri.com/code360/library/how-to-install-the-c-compiler-on-ubuntu 
 - YAML-CPP: Required for parsing YAML files. - https://github.com/jbeder/yaml-cpp 
 - YCM (Yet Another CMake Module): Used for additional CMake utilities like `InstallBasicPackageFiles` - https://github.com/robotology/ycm-cmake-modules
+- LSL - 
 
 Optional:
 - `ENABLE_ROS` is set to `ON` so ROS is needed. - https://docs.ros.org/en/humble/Installation/Ubuntu-Install-Debs.html 
