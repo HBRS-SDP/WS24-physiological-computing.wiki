@@ -3,5 +3,7 @@ From the modules that divided according to the namespaces, we need to decide whi
 Modules that we have are:
 * Processing
 * Core
-* Helper
-* 
+* Factory
+* Manager
+* Social
+* Stream
