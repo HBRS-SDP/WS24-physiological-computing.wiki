@@ -1,6 +1,7 @@
 # Steps to build the library
 
-- Start by cloning the repository in you local workspace. Make sure to clone the branch "ayush-branch" for now.
+- Start by cloning the repository in you local workspace. Make sure to clone the branch "ayush_branch" for now.
+    - To clone the specific branch use `git clone -b <branch_name> <repo link>`
 - Make sure to first also clone and build the [Lab Streaming Layer](https://github.com/sccn/labstreaminglayer?tab=readme-ov-file) in your local workspace before building this repository.
 - You can follow [this](https://github.com/sccn/labstreaminglayer/wiki/INSTALL#regarding-the-install-target) set of instructions to install the LSL repository in your local workspace.
 - The git submodule links have been updated to point at the right location. 
