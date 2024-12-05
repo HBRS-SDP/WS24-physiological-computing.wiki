@@ -1,1 +1,0 @@
-To solve the errors faced in running the module qtController and bring it to C++ Core guidelines standard
