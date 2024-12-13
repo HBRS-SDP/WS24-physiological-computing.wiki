@@ -4,5 +4,5 @@ Commit message can be anything you want, up to 50 characters. Just ensure that t
 Changes to <file_name>: <br>
 - <C++ guideline number> to line <line_number/s>.
 - <C++ guideline number> to line <line_number/s>.
-- <C++ guideline number> to line <line_number/s>.
+- <C++ guideline number> to line <line_number/s>. <br>
 ...  
