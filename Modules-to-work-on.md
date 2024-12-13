@@ -14,6 +14,6 @@ Modules that we have with number of lines:
 According to this we can distribute as 
 1. Processing + Social - 1313 (Prachi)
 2. Stream + Factory - 1396 (Ayush)
-3. Manager + Helper - 1208
+3. Manager + Helper - 1208 (Yash)
 
 Lastly, we can divide the Core accordingly 
