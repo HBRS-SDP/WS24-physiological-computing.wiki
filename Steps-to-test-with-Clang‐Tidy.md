@@ -1,5 +1,5 @@
-In `prachi_branch` There is a `./run-clang-tidy.sh` file, this automates the clang-tidy testing for c++ core guidelines process
-
 run the following command to test any of your .cpp file:
 
-`./run-clang-tidy.sh src/Processing/biquadratic.cpp`
+`clang-tidy src/Processing/biquadratic.cpp -checks='cppcoreguidelines-*' -- -std=c++17 -I/home/prachisheth/WS24-physiological-computing/HriPhysioLib/include`
+
+change the path as necessary
