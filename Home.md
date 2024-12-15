@@ -7,3 +7,4 @@ Welcome to the WS24-physiological-computing wiki! We plan to document extra info
 - [Modules to work on](https://github.com/HBRS-SDP/WS24-physiological-computing/wiki/Modules-to-work-on)
 - [Commit guidelines](https://github.com/HBRS-SDP/WS24-physiological-computing/wiki/Commit-guidelines)
 - [Clang-Tidy Testing](https://github.com/HBRS-SDP/WS24-physiological-computing/wiki/Steps-to-test-with-Clang%E2%80%90Tidy)
+- [C++ Core Guidelines Processing Modules](https://github.com/HBRS-SDP/WS24-physiological-computing/wiki/Following-C---Core-Guidelines-in-Processing-Module)
