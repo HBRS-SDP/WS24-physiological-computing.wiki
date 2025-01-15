@@ -2,7 +2,7 @@
 
 - Start by cloning the repository in you local workspace. Make sure to clone the branch "ayush_branch" for now.
     - To clone the specific branch use `git clone -b <branch_name> <repo link>`
-- Make sure to first also clone and build the [Library Lab Streaming Layer](https://github.com/sccn/liblsl) in your local workspace before building this repository.
+- Make sure to first also clone and build the [Lab Streaming Layer library](https://github.com/sccn/liblsl) in your local workspace before building this repository.
 - Also clone [this](https://github.com/robotology/yarp) repository in your workspace to work with YARP modules. Follow the installation instructions given in the link. 
 - The git submodule links have been updated to point at the right location. 
 - Run the following set of commands to build both LSL and Main Library.
