@@ -1,1 +1,2 @@
-Hello
+- [Running the main Library](https://github.com/HBRS-SDP/WS24-physiological-computing/wiki/Running-the-Main-Library)
+- [Steps to build the library](https://github.com/HBRS-SDP/WS24-physiological-computing/wiki/Steps-to-build-the-library)
