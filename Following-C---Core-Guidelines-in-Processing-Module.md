@@ -9,3 +9,18 @@ Some of the C++ core guidelines that are followed in `biquadratic.cpp` are :
 Clang-Tidy Test - 
 
 ![Screenshot from 2024-12-15 22-01-01](https://github.com/user-attachments/assets/02471b9e-0917-49a0-ac92-6dfd7d458913)
+
+2. `butterworthBandNoch.cpp`
+
+C++ core guidelines that are followed in `butterworthBandNoch.cpp` are :
+
+* `hriPhysio::Processing::pi` should ideally be declared as `constexpr` so you can’t change the value by mistake. [Expressions and statements.25](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#es25-declare-an-object-const-or-constexpr-unless-you-want-to-modify-its-value-later-on)
+
+Clang-Tidy Test(Before) - 
+
+![Screenshot from 2025-01-16 14-22-16](https://github.com/user-attachments/assets/4e79f448-3eb4-4258-8e16-7183e011b58f)
+
+
+Clang-Tidy Test(After) -
+ 
+![Screenshot from 2025-01-16 14-21-10](https://github.com/user-attachments/assets/edd0de9e-288c-4d87-b5aa-673ae704e7cb)
