@@ -1,8 +1,5 @@
 Welcome to the WS24-physiological-computing wiki! We plan to document extra information regarding the repository here.
 
-- [Copyright Statement](https://github.com/HBRS-SDP/WS24-physiological-computing/wiki/ADD--COPYRIGHT-POLICY)
-- [Modules to work on](https://github.com/HBRS-SDP/WS24-physiological-computing/wiki/Modules-to-work-on)
-- [Commit guidelines](https://github.com/HBRS-SDP/WS24-physiological-computing/wiki/Commit-guidelines)
-- [Clang-Tidy Testing](https://github.com/HBRS-SDP/WS24-physiological-computing/wiki/Steps-to-test-with-Clang%E2%80%90Tidy)
 - [Info related to: C++ Core Guidelines](https://github.com/HBRS-SDP/WS24-physiological-computing/wiki/Info-related-to:-C---Core-guidelines)
 - [Info related to: Running the library](https://github.com/HBRS-SDP/WS24-physiological-computing/wiki/Info-related-to:-Running-Library)
+- [Info related to: Standard guidelines](https://github.com/HBRS-SDP/WS24-physiological-computing/wiki/Info-related-to:-Standard-guidelines)
