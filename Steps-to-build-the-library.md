@@ -1,5 +1,3 @@
-# Steps to build the library
-
 - Start by cloning the repository in you local workspace. Make sure to clone the branch "ayush_branch" for now.
     - To clone the specific branch use `git clone -b <branch_name> <repo link>`
 - Make sure to first also clone and build the [Lab Streaming Layer library](https://github.com/sccn/liblsl) in your local workspace before building this repository.
