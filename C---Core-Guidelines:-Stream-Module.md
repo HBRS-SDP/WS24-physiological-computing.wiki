@@ -27,4 +27,16 @@
 - After Clang-tidy test:
 ![after - lslStreamer](https://github.com/user-attachments/assets/8a48f17d-89a9-41f9-a9e0-48abf38c3e29)
 
+3. ## rosStreamer.cpp
+
+- Before Clang-tidy test:
+![before - rosStreamer](https://github.com/user-attachments/assets/fb07ce40-b409-46b8-8450-87c66b02e9f1)
+
+- Guidelines followed:
+  - Pro safety: Type-safety profile
+    - [Type.6](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Pro-type-memberinit): Always initialize a data member: [always initialize](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Res-always), possibly using [default constructors](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rc-default0) or [default member initializers](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rc-in-class-initializer). Clang-Tidy is complaining because sub and pub are uninitialized. The fix is explicit member initialization.
+  - ES: Expressions and statements
+    - [ES.45](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#es45-avoid-magic-constants-use-symbolic-constants): Avoid “magic constants”; use symbolic constants. There was a magic number 1000 in pub_buffer, replaced that with a variable.
+
+
 
