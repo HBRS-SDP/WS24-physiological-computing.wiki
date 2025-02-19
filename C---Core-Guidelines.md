@@ -1,4 +1,4 @@
-This page is to discuss about the [C++ core guidelines]{https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#main} to be used. 
+This page is to discuss about the [C++ core guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#main) to be used. 
 
 C++ Guidelines that are recommeded by the Client:
 
