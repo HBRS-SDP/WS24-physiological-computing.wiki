@@ -18,6 +18,13 @@
 - Guidelines followed:
   - ES: Expressions and statements
     - [ES.25](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#es20-always-initialize-an-object): Always initialize an object. Variable 'cf_type' is not initialized
-    - [ES.46](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#es46-avoid-lossy-narrowing-truncating-arithmetic-conversions): Avoid lossy (narrowing, truncating) arithmetic conversions. Implicit conversions should be made using the variables `num_channels, sampling_rate and frame_length`. 
+    - [ES.45](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#es45-avoid-magic-constants-use-symbolic-constants): Avoid “magic constants”; use symbolic constants 
+    - [ES.46](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#es46-avoid-lossy-narrowing-truncating-arithmetic-conversions): Avoid lossy (narrowing, truncating) arithmetic conversions. Implicit conversions should be made using the variables `num_channels, sampling_rate and frame_length`.
+ 
+  - I: Interfaces
+    - [I.11](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#i11-never-transfer-ownership-by-a-raw-pointer-t-or-reference-t): Never transfer ownership by a raw pointer (T*) or reference (T&)
+
+- After Clang-tidy test:
+![after - lslStreamer](https://github.com/user-attachments/assets/8a48f17d-89a9-41f9-a9e0-48abf38c3e29)
 
 
