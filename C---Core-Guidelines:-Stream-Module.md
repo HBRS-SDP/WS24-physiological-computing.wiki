@@ -15,4 +15,9 @@
 - Before Clang-tidy test:
 ![before - lslStreamer](https://github.com/user-attachments/assets/246f61a0-a000-4d9c-b2d6-fd93ac9535c3)
 
+- Guidelines followed:
+  - ES: Expressions and statements
+    - [ES.25](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#es20-always-initialize-an-object): Always initialize an object. Variable 'cf_type' is not initialized
+    - [ES.46](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#es46-avoid-lossy-narrowing-truncating-arithmetic-conversions): Avoid lossy (narrowing, truncating) arithmetic conversions. Implicit conversions should be made using the variables `num_channels, sampling_rate and frame_length`. 
+
 
