@@ -5,7 +5,7 @@
 
 - Guidelines followed:
   - ES: Expressions and statements
-    - [ES.45: Avoid “magic constants”; use symbolic constants](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#es45-avoid-magic-constants-use-symbolic-constants)
+    - [ES.45](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#es45-avoid-magic-constants-use-symbolic-constants): Avoid “magic constants”; use symbolic constants
 
 - After Clang-tidy test:
 ![after - csvStreamer](https://github.com/user-attachments/assets/9417aed5-edc5-4002-b0ab-c0edd7ca74f9)
