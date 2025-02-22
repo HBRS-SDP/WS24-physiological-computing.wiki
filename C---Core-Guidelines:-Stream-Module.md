@@ -42,5 +42,18 @@
 - After Clang-tidy test:
 ![after - rosStreamer](https://github.com/user-attachments/assets/f0504aba-b132-421c-a9ba-368440e53d1c)
 
+4. ## streamerInterface.cpp
+
+- Before Clang-tidy test:
+![image](https://github.com/user-attachments/assets/1a2fd9cd-15c7-48e6-bd5e-24a805905df0)
+
+- Guidelines followed:
+  - Pro safety: Type-safety profile
+    - [Type.6](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Pro-type-memberinit): Always initialize a data member: [always initialize](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Res-always), possibly using [default constructors](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rc-default0) or [default member initializers](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rc-in-class-initializer). Clang-Tidy is complaining because sampling_rate and var, are uninitialized. The fix is explicit member initialization.
+
+- After Clang-tidy test:
+![image](https://github.com/user-attachments/assets/c1707550-1428-40b6-a30d-dd3006ec1ad6)
+
+
 
 
