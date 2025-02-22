@@ -37,6 +37,10 @@
     - [Type.6](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Pro-type-memberinit): Always initialize a data member: [always initialize](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Res-always), possibly using [default constructors](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rc-default0) or [default member initializers](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rc-in-class-initializer). Clang-Tidy is complaining because sub and pub are uninitialized. The fix is explicit member initialization.
   - ES: Expressions and statements
     - [ES.45](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#es45-avoid-magic-constants-use-symbolic-constants): Avoid “magic constants”; use symbolic constants. There was a magic number 1000 in pub_buffer, replaced that with a variable.
+  - A Missing ROS header file error persists even though the header file exists and is in the correct directory. This error is related to the fact that the library cannot communicate properly with the ROS libraries in the local machine. The error can also be caused by the library requiring an ROS1 interface rather than ROS2.  
+
+- After Clang-tidy test:
+![after - rosStreamer](https://github.com/user-attachments/assets/f0504aba-b132-421c-a9ba-368440e53d1c)
 
 
 
