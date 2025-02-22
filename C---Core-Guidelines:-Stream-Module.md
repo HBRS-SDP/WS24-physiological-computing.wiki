@@ -54,6 +54,15 @@
 - After Clang-tidy test:
 ![image](https://github.com/user-attachments/assets/c1707550-1428-40b6-a30d-dd3006ec1ad6)
 
+5. ## yarpStreamer.cpp
 
+- Before Clang-tidy test:
+![image](https://github.com/user-attachments/assets/37cc8b45-2423-44c0-9e21-d5aad3f6f872)
 
+- Guidelines followed:
+  - Pro safety: Type-safety profile
+    - [Type.6](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Pro-type-memberinit): Always initialize a data member: [always initialize](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Res-always), possibly using [default constructors](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rc-default0) or [default member initializers](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#Rc-in-class-initializer). Clang-Tidy is complaining because temp is uninitialized. The fix is explicit member initialization.
+
+- After Clang-tidy test:
+![image](https://github.com/user-attachments/assets/5c9c1448-c8c0-4923-9794-c39fcffde57b)
 
