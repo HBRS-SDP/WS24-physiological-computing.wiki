@@ -31,12 +31,17 @@ Clang-Tidy Test(After) -
 
 Clang-Tidy Test -
 
-
 ![Screenshot from 2025-02-26 12-20-21](https://github.com/user-attachments/assets/0433f3f9-6501-40a0-a145-7216e6911e85)
 
 4. `butterworthHighPass.cpp`
 
 * Avoid “magic constants”; use symbolic constants [Expressions and statements.45](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#es45-avoid-magic-constants-use-symbolic-constants)
 
-5. 
+* All variables are initialized to prevent undefined behavior. [Philosophy.2](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#p2-write-in-iso-standard-c)
+
+Clang-Tidy Test -
+
+![Screenshot from 2025-02-26 12-48-29](https://github.com/user-attachments/assets/27e3af1d-6f07-4a13-b88d-f66b7793edaa)
+
+5. ``
 
