@@ -43,5 +43,9 @@ Clang-Tidy Test -
 
 ![Screenshot from 2025-02-26 12-48-29](https://github.com/user-attachments/assets/27e3af1d-6f07-4a13-b88d-f66b7793edaa)
 
-5. ``
+5. `butterworthLowPass.cpp`
+
+- Same changes as the `butterworthHighPass.cpp` file.
+
+6. `hilbertTransform.cpp`
 
