@@ -24,3 +24,13 @@ Clang-Tidy Test(Before) -
 Clang-Tidy Test(After) -
  
 ![Screenshot from 2025-01-16 14-21-10](https://github.com/user-attachments/assets/edd0de9e-288c-4d87-b5aa-673ae704e7cb)
+
+3. `butterworthBandPass.cpp`
+
+This .cpp file has same C++ Core guideline changes as the `butterworthBandNoch.cpp`
+
+Clang-Tidy Test -
+
+
+![Screenshot from 2025-02-26 12-20-21](https://github.com/user-attachments/assets/0433f3f9-6501-40a0-a145-7216e6911e85)
+
