@@ -15,7 +15,7 @@ Clang-Tidy Test -
 C++ core guidelines that are followed in `butterworthBandNoch.cpp` are :
 
 * `hriPhysio::Processing::pi` should ideally be declared as `constexpr` so you can’t change the value by mistake. [Expressions and statements.25](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#es25-declare-an-object-const-or-constexpr-unless-you-want-to-modify-its-value-later-on)
-
+* Avoid “magic constants”; use symbolic constants [Expressions and statements.45](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#es45-avoid-magic-constants-use-symbolic-constants)
 Clang-Tidy Test(Before) - 
 
 ![Screenshot from 2025-01-16 14-22-16](https://github.com/user-attachments/assets/4e79f448-3eb4-4258-8e16-7183e011b58f)
@@ -27,10 +27,16 @@ Clang-Tidy Test(After) -
 
 3. `butterworthBandPass.cpp`
 
-This .cpp file has same C++ Core guideline changes as the `butterworthBandNoch.cpp`
+* Avoid “magic constants”; use symbolic constants [Expressions and statements.45](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#es45-avoid-magic-constants-use-symbolic-constants)
 
 Clang-Tidy Test -
 
 
 ![Screenshot from 2025-02-26 12-20-21](https://github.com/user-attachments/assets/0433f3f9-6501-40a0-a145-7216e6911e85)
+
+4. `butterworthHighPass.cpp`
+
+* Avoid “magic constants”; use symbolic constants [Expressions and statements.45](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#es45-avoid-magic-constants-use-symbolic-constants)
+
+5. 
 
