@@ -49,3 +49,26 @@ Clang-Tidy Test -
 
 6. `hilbertTransform.cpp`
 
+- Avoid “magic constants”; use symbolic constants [Expressions and statements.45](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#es45-avoid-magic-constants-use-symbolic-constants)
+- Avoid Complicated Values [Expressions and statements.40](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#es40-avoid-complicated-expressions)
+- Prefer `std::vector` to array [Interfaces.1](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#i1-make-interfaces-explicit)
+
+Clang-Tidy Test (Before):
+![Screenshot from 2025-02-28 12-09-23](https://github.com/user-attachments/assets/bf75cc5a-1923-4774-b9be-4664a83c2ce1)
+Clang-Tidy Test (After):
+![Screenshot from 2025-02-28 12-30-45](https://github.com/user-attachments/assets/aea429d1-6947-4a0a-993a-9ab4e8e47c76)
+
+7. `spectrogram.cpp`
+
+- Avoid “magic constants”; use symbolic constants [Expressions and statements.45](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#es45-avoid-magic-constants-use-symbolic-constants)
+- Uninitialized Member Variable [Expressions and statements.20](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#es20-always-initialize-an-object)
+- Eliminate Unnecessary `return` Statement [Function.46](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#f46-int-is-the-return-type-for-main)
+
+Clang-Tidy Test (Before):
+![Screenshot from 2025-02-28 13-03-36](https://github.com/user-attachments/assets/6f073f74-761c-4719-ab96-434b734fc464)
+
+
+Clang-Tidy Test (After):
+![Screenshot from 2025-02-28 13-03-53](https://github.com/user-attachments/assets/ac4729ff-21f3-4d86-b273-e0c37749fc6f)
+
+
