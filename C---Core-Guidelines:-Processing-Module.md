@@ -56,6 +56,7 @@ Clang-Tidy Test -
 Clang-Tidy Test (Before):
 ![Screenshot from 2025-02-28 12-09-23](https://github.com/user-attachments/assets/bf75cc5a-1923-4774-b9be-4664a83c2ce1)
 Clang-Tidy Test (After):
+
 ![Screenshot from 2025-02-28 12-30-45](https://github.com/user-attachments/assets/aea429d1-6947-4a0a-993a-9ab4e8e47c76)
 
 7. `spectrogram.cpp`
