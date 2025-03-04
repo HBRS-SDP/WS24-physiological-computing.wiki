@@ -15,6 +15,10 @@
 - Before CLang-tidy test:
 ![image](https://github.com/user-attachments/assets/30edc591-2a25-4a69-ab44-4a28ebde3d3f)
 
+- Guidelines followed:
+  - C: Classes and class hierarchies
+    - [C.35](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#c35-a-base-class-destructor-should-be-either-public-and-virtual-or-protected-and-non-virtual): A base class destructor should be either public and virtual, or protected and non-virtual. 
+
 
 2. ## lslStreamer.cpp
 
