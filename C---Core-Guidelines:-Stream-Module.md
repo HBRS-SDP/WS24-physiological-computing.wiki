@@ -81,6 +81,16 @@
 - After Clang-tidy test:
 ![image](https://github.com/user-attachments/assets/c1707550-1428-40b6-a30d-dd3006ec1ad6)
 
+### streamerInterface.h
+
+- Before Clang-tidy test:
+![image](https://github.com/user-attachments/assets/173c49c6-01b7-4b7c-a80d-c3b6bca0b5fb)
+
+- Guidelines followed:
+  - C: Classes and class hierarchies
+    - [C.21](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#c21-if-you-define-or-delete-any-copy-move-or-destructor-function-define-or-delete-them-all): If you define or =delete any copy, move, or destructor function, define or =delete them all. Add default implementations for special member functions to follow the Rule of Five.
+    - [C.35](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#c35-a-base-class-destructor-should-be-either-public-and-virtual-or-protected-and-non-virtual): A base class destructor should be either public and virtual, or protected and non-virtual. Since CsvStreamer is derived from StreamerInterface, it should have a virtual destructor to ensure proper cleanup of derived class objects when deleted via a base class pointer.
+
 5. ## yarpStreamer.cpp
 
 - Before Clang-tidy test:
