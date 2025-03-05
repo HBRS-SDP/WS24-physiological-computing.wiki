@@ -45,6 +45,14 @@
 - Before Clang-tidy test:
 ![image](https://github.com/user-attachments/assets/97122f36-e053-4786-b852-5a63ca05bce7)
 
+- Guidelines followed:
+  - C: Classes and class hierarchies
+    - [C.21](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#c21-if-you-define-or-delete-any-copy-move-or-destructor-function-define-or-delete-them-all): If you define or =delete any copy, move, or destructor function, define or =delete them all. Add default implementations for special member functions to follow the Rule of Five.
+    - [C.35](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#c35-a-base-class-destructor-should-be-either-public-and-virtual-or-protected-and-non-virtual): A base class destructor should be either public and virtual, or protected and non-virtual. Since CsvStreamer is derived from StreamerInterface, it should have a virtual destructor to ensure proper cleanup of derived class objects when deleted via a base class pointer.
+
+- After Clang-tidy test:
+![image](https://github.com/user-attachments/assets/3c1fd7d5-17f9-426f-927f-1f735020e3d2)
+
 
 3. ## rosStreamer.cpp
 
