@@ -18,7 +18,7 @@
 - Guidelines followed:
   - C: Classes and class hierarchies
     - [C.35](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#c35-a-base-class-destructor-should-be-either-public-and-virtual-or-protected-and-non-virtual): A base class destructor should be either public and virtual, or protected and non-virtual. Since CsvStreamer is derived from StreamerInterface, it should have a virtual destructor to ensure proper cleanup of derived class objects when deleted via a base class pointer.
-    - 
+    - [C.21](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#c21-if-you-define-or-delete-any-copy-move-or-destructor-function-define-or-delete-them-all): If you define or =delete any copy, move, or destructor function, define or =delete them all. Add default implementations for special member functions to follow the Rule of Five.
 
 
 2. ## lslStreamer.cpp
