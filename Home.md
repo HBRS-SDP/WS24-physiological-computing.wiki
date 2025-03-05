@@ -3,4 +3,5 @@ Welcome to the WS24-physiological-computing wiki! We plan to document extra info
 - [Info related to: C++ Core Guidelines](https://github.com/HBRS-SDP/WS24-physiological-computing/wiki/Info-related-to:-C---Core-guidelines)
 - [Info related to: Running the library](https://github.com/HBRS-SDP/WS24-physiological-computing/wiki/Info-related-to:-Running-Library)
 - [Info related to: Standard guidelines](https://github.com/HBRS-SDP/WS24-physiological-computing/wiki/Info-related-to:-Standard-guidelines)
-- [Infor related to: Functionalities of Modules](https://github.com/HBRS-SDP/WS24-physiological-computing/wiki/Functionalities-of-modules)
+- [Info related to: Functionalities of Modules](https://github.com/HBRS-SDP/WS24-physiological-computing/wiki/Functionalities-of-modules)
+- [Info related to: Test File and ROS Node]()
