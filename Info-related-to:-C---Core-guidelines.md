@@ -8,3 +8,5 @@
 - [C++ Core Guidelines: Factory Module](https://github.com/HBRS-SDP/WS24-physiological-computing/wiki/C-Core-Guidelines:-Factory-Module)
 
 #### Yash :muscle:
+- [C++ Core Guidelines: Manager Module]
+- [C++ Core Guidelines: Core Module]
