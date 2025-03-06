@@ -1,10 +1,10 @@
-`Processing/spectrogram.cpp`
+# `Processing/spectrogram.cpp`
 
 To Test the working of HriPhysioLib modules, `spectrogram.cpp` file is used; as it reveals hidden frequency patterns.
 
 The Spectrogram class processes physiological signals by applying the short-time Fourier transform (STFT) to extract frequency-domain features. It first segments the input signal into overlapping windows using a Hamming function, then applies the Fast Fourier Transform (FFT) to each window to convert the signal from the time domain to the frequency domain. The resulting power spectrum values are stored in a matrix, forming the spectrogram.
 
-`main.cpp`
+# `main.cpp`
 
 This program processes physiological data to generate a spectrogram. 
 
@@ -28,4 +28,4 @@ To Test it; run using following command:
 
 - `./spectrogram_out`
 
-`ros node`
+# `ros node`
