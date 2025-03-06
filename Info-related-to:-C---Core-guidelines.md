@@ -9,4 +9,4 @@
 
 #### Yash :muscle:
 - [C++ Core Guidelines: Manager Module]
-- [C++ Core Guidelines: Core Module]
+- [C++ Core Guidelines: Helper Module]
