@@ -22,4 +22,10 @@ From CSV File:
 
 ![Screenshot from 2025-03-05 16-38-43](https://github.com/user-attachments/assets/6a4db55b-1f09-456f-b772-25280976e5d9)
 
+To Test it; run using following command:
+
+- `g++ src/Processing/main.cpp src/Processing/spectrogram.cpp -Iinclude -Iinclude/PocketFFT -o spectrogram_out -std=c++17`
+
+- `./spectrogram_out`
+
 `ros node`
