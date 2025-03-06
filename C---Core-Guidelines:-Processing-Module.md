@@ -73,3 +73,6 @@ Clang-Tidy Test (After):
 ![Screenshot from 2025-02-28 13-03-53](https://github.com/user-attachments/assets/ac4729ff-21f3-4d86-b273-e0c37749fc6f)
 
 
+- `hilbertTransform.h`, `spectrogram.h`.
+
+Some changes to above .h files to match the function declaration in .cpp files. 
