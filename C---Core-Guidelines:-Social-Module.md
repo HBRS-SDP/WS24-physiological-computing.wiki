@@ -5,3 +5,8 @@
 Clang-Tidy (Before & After):
 
 ![image](https://github.com/user-attachments/assets/c027ab8b-cb49-4bb9-bbda-0579b0fe3ccf)
+
+ 
+`robotInterface.h`
+
+Some changes to above .h files to match the function declaration in .cpp files. 
