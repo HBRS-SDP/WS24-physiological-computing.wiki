@@ -33,3 +33,15 @@ This file applies a **short-time Fourier transform (STFT)**, using the Hamming w
 #### `robotInterface.cpp`
 
 This file implements the **RobotInterface**, a class that provides a common interface for controlling a social robot in human-robot interaction.
+
+# Stream
+
+#### `csvStreamer.cpp`
+
+#### `lslStreamer.cpp`
+
+#### `rosStreamer.cpp`
+
+#### `streamerInterface.cpp`
+
+#### `yarpStreamer.cpp`
