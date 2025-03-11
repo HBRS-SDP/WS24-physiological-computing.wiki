@@ -28,4 +28,24 @@ To Test it; run using following command:
 
 - `./spectrogram_out`
 
-# `ros node`
+# `spectrogram_publisher.cpp`
+Description:
+
+This C++ program is a ROS 2 node that generates and publishes spectrogram data based on user-provided input. It allows the user to either: manually enter data, or load data from a CSV file. The data processing is performed in the same way as `main.cpp`.
+
+The input data is processed using the HriPhysio library's Spectrogram class, and the computed spectrogram is published as a ROS 2 message on the `/spectrogram_output` topic.
+
+Demo Screenshots:
+
+![WhatsApp Image 2025-03-11 at 12 30 16_ef97b36c](https://github.com/user-attachments/assets/7e598e26-b7da-45d4-b16f-8f1a8c9581fe)
+
+![WhatsApp Image 2025-03-11 at 12 30 53_68e52774](https://github.com/user-attachments/assets/15dd07b2-fc84-4c89-b09c-960b36f86bae)
+
+To Test it; run using following command:
+
+- Clone the `hriphysio_pkg` in your local ros2 workspace.
+- Change line 17 (HRIPHYSIO_LIB_PATH) from the CmakeLists.txt (# Add HriPhysioLib manually) to the location of your HriPhysioLib location. Make sure that the HriphysioLib library is properly built without any errors. <br>
+- build your workspace:        `colcon build --packages-select hriphysio_pkg` 
+- source your ros2 workspace:  `source install/setup.bash`
+- run the publisher node :     `ros2 run hriphysio_pkg spectrogram_publisher_node`
+
