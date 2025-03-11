@@ -1,6 +1,6 @@
 # Processing
 
-* `biquadratic.cpp`
+#### `biquadratic.cpp`
 
 This file implements a **Biquadratic filter** for signal processing. It updates filter coefficients dynamically based on the center frequency and applies a bilinear transformation to process input signals, helping remove noise or extract relevant frequency components.
 
