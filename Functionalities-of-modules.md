@@ -45,3 +45,7 @@ This file implements the **RobotInterface**, a class that provides a common inte
 #### `streamerInterface.cpp`
 
 #### `yarpStreamer.cpp`
+
+# Factory
+
+#### `streamerFactory.cpp`
